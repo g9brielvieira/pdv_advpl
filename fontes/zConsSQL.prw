@@ -7,7 +7,7 @@
 
 /*/{Protheus.doc} BA99C01
 Função para consulta de produto (SB1 )
-@author Denis Guedes
+@author Gabriel N.
 @since 09/06/2021
 @version 1.0
 	//@param cConsSQLM, Caracter, Consulta SQL
@@ -215,8 +215,7 @@ EndIf
 
 /*---------------------------------------------------------------------*
  | Func:  fCriaMsNew                                                   |
- | Autor: Denis Guedes                                                |
- | Data: 10/07/2017                                                   |
+ | Autor: Gabriel N.                                                |                                                   |
  | Desc:  Função para criar a estrutura da MsNewGetDados               |
  | Obs.:  /                                                            |
  *---------------------------------------------------------------------*/
@@ -281,8 +280,7 @@ Static Function fCriaMsNew()
 Return
 /*---------------------------------------------------------------------*
  | Func:  fPopula                                                      |
- | Autor: Denis Guedes                                                |
- | Data:  10/07/2017                                                   |
+ | Autor: Gabriel N.                                                |                                                  |
  | Desc:  Função que popula a tabela auxiliar da MsNewGetDados         |
  | Obs.:  /                                                            |
  *---------------------------------------------------------------------*/
@@ -419,8 +417,7 @@ Static Function fPopula()
 Return
 /*---------------------------------------------------------------------*
  | Func:  fConfirm                                                     |
- | Autor: Denis Guedes                                                |
- | Data: 10/07/2017                                                   |
+ | Autor: Gabriel N.                                                |                                                   |
  | Desc:  Função de confirmação da rotina                              |
  | Obs.:  /                                                            |
  *---------------------------------------------------------------------*/
@@ -460,8 +457,7 @@ Static Function fConfirm()
 Return()
 /*---------------------------------------------------------------------*
  | Func:  fLimpar                                                      |
- | Autor: Denis Guedes                                                |
- | Data: 10/07/2017                                                   |
+ | Autor: Gabriel N.                                                |                                            |
  | Desc:  Função que limpa os dados da rotina                          |
  | Obs.:  /                                                            |
  *---------------------------------------------------------------------*/
@@ -480,8 +476,7 @@ Static Function fLimpar()
 Return
 /*---------------------------------------------------------------------*
  | Func:  fCancela                                                     |
- | Autor: Denis Guedes                                                |
- | Data: 10/07/2017                                                   |
+ | Autor: Gabriel N.                                                |                                                 |
  | Desc:  Função de cancelamento da rotina                             |
  | Obs.:  /                                                            |
  *---------------------------------------------------------------------*/
@@ -493,8 +488,7 @@ Static Function fCancela()
 Return
 /*---------------------------------------------------------------------*
  | Func:  fVldPesq                                                     |
- | Autor: Denis Guedes                                                |
- | Data: 10/07/2017                                                   |
+ | Autor: Gabriel N.                                                |                                                 |
  | Desc:  Função que valida o campo digitado                           |
  | Obs.:  /                                                            |
  *---------------------------------------------------------------------*/
